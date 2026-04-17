@@ -1,0 +1,350 @@
+[
+  {
+    "name": "home.index",
+    "path": "/"
+  },
+  {
+    "name": "politicadeprivacidade.index",
+    "path": "/politicadeprivacidade"
+  },
+  {
+    "name": "lgpd.index",
+    "path": "/lgpd"
+  },
+  {
+    "name": "pcg.index",
+    "path": "/contasdegoverno"
+  },
+  {
+    "name": "rgm.index",
+    "path": "/rgm"
+  },
+  {
+    "name": "atricon.index",
+    "path": "/atricon"
+  },
+  {
+    "name": "gestores.index",
+    "path": "/gestores"
+  },
+  {
+    "name": "institucional.index",
+    "path": "/institucional"
+  },
+  {
+    "name": "galeria-gestores.index",
+    "path": "/galeriagestores"
+  },
+  {
+    "name": "dados-do-municipio.index",
+    "path": "/prefeitura"
+  },
+  {
+    "name": "dados-abertos.index",
+    "path": "/dados-abertos"
+  },
+  {
+    "name": "carta-de-servicos.index",
+    "path": "/cartadeservicos"
+  },
+  {
+    "name": "videos.index",
+    "path": "/videos"
+  },
+  {
+    "name": "mapa-site.index",
+    "path": "/mapa"
+  },
+  {
+    "name": "simbolos-municipal.index",
+    "path": "/simbolos-municipais"
+  },
+  {
+    "name": "covid.index",
+    "path": "/covid19"
+  },
+  {
+    "name": "estagiarios.index",
+    "path": "/estagiarios"
+  },
+  {
+    "name": "eventos.index",
+    "path": "/eventos"
+  },
+  {
+    "name": "estabelecimentos.index",
+    "path": "/estabelecimentos"
+  },
+  {
+    "name": "agendas.index",
+    "path": "/agendas"
+  },
+  {
+    "name": "dom.index",
+    "path": "/doms"
+  },
+  {
+    "name": "escolas.index",
+    "path": "/escolas"
+  },
+  {
+    "name": "pesquisa.index",
+    "path": "/pesquisa"
+  },
+  {
+    "name": "transparencia.index",
+    "path": "/transparencia"
+  },
+  {
+    "name": "contratos.index",
+    "path": "/transparencia/contratos"
+  },
+  {
+    "name": "rescisoes.index",
+    "path": "/transparencia/contratos/rescisoes"
+  },
+  {
+    "name": "aditivos.index",
+    "path": "/transparencia/aditivos"
+  },
+  {
+    "name": "contrato.covid.index",
+    "path": "/transparencia/contratos/covid"
+  },
+  {
+    "name": "agentes.index",
+    "path": "/transparencia/agentes"
+  },
+  {
+    "name": "transparencia.credores.index",
+    "path": "/transparencia/credores"
+  },
+  {
+    "name": "transparencia.receita.index",
+    "path": "/transparencia/receitas"
+  },
+  {
+    "name": "fiscais-contratos.index",
+    "path": "/transparencia/fiscais-contratos"
+  },
+  {
+    "name": "transparencia.terceirizados.index",
+    "path": "/transparencia/terceirizados"
+  },
+  {
+    "name": "inidoneas.index",
+    "path": "/transparencia/inidoneas"
+  },
+  {
+    "name": "transparencia.receita-emendas.index",
+    "path": "/transparencia/receita-emendas"
+  },
+  {
+    "name": "transparencia.detalhamento-pessoal.index",
+    "path": "/transparencia/detalhamento-pessoal"
+  },
+  {
+    "name": "transparencia.receitas.index",
+    "path": "/transparencia/receitas"
+  },
+  {
+    "name": "transparencia.despesas.index",
+    "path": "/transparencia/despesas"
+  },
+  {
+    "name": "transparencia.empenhos.index",
+    "path": "/transparencia/empenhos"
+  },
+  {
+    "name": "transparencia.liquidacoes.index",
+    "path": "/transparencia/liquidacoes"
+  },
+  {
+    "name": "transparencia.pagamentos.index",
+    "path": "/transparencia/pagamentos"
+  },
+  {
+    "name": "transparencia.restos-a-pagar.index",
+    "path": "/transparencia/restos-a-pagar"
+  },
+  {
+    "name": "transparencia.desclassificados.index",
+    "path": "/transparencia/desclassificados"
+  },
+  {
+    "name": "secretarias.index",
+    "path": "/secretarias"
+  },
+  {
+    "name": "veiculos.index",
+    "path": "/veiculos"
+  },
+  {
+    "name": "concelhos.index",
+    "path": "/conselhos"
+  },
+  {
+    "name": "obras.index",
+    "path": "/obras"
+  },
+  {
+    "name": "convenios.index",
+    "path": "/convenios"
+  },
+  {
+    "name": "convenios-sem-transferencia.index",
+    "path": "/convenios-sem-transferencia"
+  },
+  {
+    "name": "emendas.index",
+    "path": "/emendas"
+  },
+  {
+    "name": "ponto-turistico.index",
+    "path": "/pontos-turisticos"
+  },
+  {
+    "name": "publicacoes.index",
+    "path": "/publicacoes"
+  },
+  {
+    "name": "processo-seletivo.index",
+    "path": "/publicacoes/processos-seletivos"
+  },
+  {
+    "name": "leis-municipais.index",
+    "path": "/publicacoes/leis"
+  },
+  {
+    "name": "decretos.index",
+    "path": "/publicacoes/decretos"
+  },
+  {
+    "name": "diarias.index",
+    "path": "/publicacoes/diarias"
+  },
+  {
+    "name": "transparencia.tabela-diaria.index",
+    "path": "/publicacoes/diarias/tabela"
+  },
+  {
+    "name": "noticia.index",
+    "path": "/publicacoes/noticias"
+  },
+  {
+    "name": "portarias.index",
+    "path": "/publicacoes/portarias"
+  },
+  {
+    "name": "portaria.concessao.index",
+    "path": "/publicacoes/portarias/concessao"
+  },
+  {
+    "name": "portaria.nomeacao.index",
+    "path": "/publicacoes/portarias/nomeacao"
+  },
+  {
+    "name": "portaria.exoneracao.index",
+    "path": "/publicacoes/portarias/exoneracao"
+  },
+  {
+    "name": "lrf.index",
+    "path": "/publicacoes/prestacoes"
+  },
+  {
+    "name": "licitacoes.index",
+    "path": "/publicacoes/licitacoes/todas"
+  },
+  {
+    "name": "adesao-atas.index",
+    "path": "/publicacoes/licitacoes/adesao-atas"
+  },
+  {
+    "name": "ata-registros.index",
+    "path": "/publicacoes/licitacoes/ata-registros"
+  },
+  {
+    "name": "dispensas.index",
+    "path": "/publicacoes/dispensas/todas"
+  },
+  {
+    "name": "inexigibilidades.index",
+    "path": "/publicacoes/inexigibilidades/todas"
+  },
+  {
+    "name": "dispensas-inexigibilidades.index",
+    "path": "/publicacoes/dispensas-inexigibilidades"
+  },
+  {
+    "name": "outras-publicacoes.index",
+    "path": "/publicacoes/outras"
+  },
+  {
+    "name": "renuncias-fiscais.index",
+    "path": "/publicacoes/renuncias-fiscais"
+  },
+  {
+    "name": "desoneracao.index",
+    "path": "/publicacoes/desoneracao"
+  },
+  {
+    "name": "incentivos-culturais.index",
+    "path": "/publicacoes/incentivos-culturais"
+  },
+  {
+    "name": "lai.index",
+    "path": "/publicacoes/lai"
+  },
+  {
+    "name": "espera-creche.index",
+    "path": "/publicacoes/espera-creche"
+  },
+  {
+    "name": "galeria-fotos.index",
+    "path": "/galeriafotos"
+  },
+  {
+    "name": "faq.index",
+    "path": "/faq"
+  },
+  {
+    "name": "ouvidoria.index",
+    "path": "/ouvidoria"
+  },
+  {
+    "name": "satisfacao.index",
+    "path": "/satisfacao"
+  },
+  {
+    "name": "saude.index",
+    "path": "/saude"
+  },
+  {
+    "name": "unidades-saude.index",
+    "path": "/unidades-saude"
+  },
+  {
+    "name": "medicamentos.index",
+    "path": "/medicamentos"
+  },
+  {
+    "name": "guia.index",
+    "path": "/guia-empresarial"
+  },
+  {
+    "name": "guia.sobre.index",
+    "path": "/guia-empresarial/sobre"
+  },
+  {
+    "name": "guia.cadastro.index",
+    "path": "/guia-empresarial/cadastro"
+  },
+  {
+    "name": "sala-empreendedor.index",
+    "path": "/sala-empreendedor"
+  },
+  {
+    "name": "planosmunicipais.index",
+    "path": "/planosmunicipais"
+  }
+]
